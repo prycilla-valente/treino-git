@@ -1,2 +1,5 @@
-Prycilla Valente
-28 de Julho de 2026.
+Nome: Prycilla Valente
+Data: 28 de Julho de 2026.
+
+Descrição:
+Este projeto faz parte dos meus estudos em desenvolvimento web e foi criado para praticar a estruturação de páginas com HTML e a estilização utilizando CSS.
