@@ -5,3 +5,4 @@ Descrição:
 Este projeto faz parte dos meus estudos em desenvolvimento web e foi criado para praticar a estruturação de páginas com HTML e a estilização utilizando CSS.
 
 Alteração 01
+Alteração 02
