@@ -67,3 +67,5 @@ treino-git/
 ## Objetivo
 
 Consolidar os conhecimentos em Git e GitHub, registrando a evolução dos estudos por meio de exercícios práticos, servindo também como um portfólio de aprendizado.
+
+Clone realizado com sucesso.
