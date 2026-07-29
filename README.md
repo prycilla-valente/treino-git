@@ -1,3 +1,4 @@
+Este é um projeto de git desenvolvido na branch feature-texto.
 Nome: Prycilla Valente
 Data: 28 de Julho de 2026.
 
