@@ -1,4 +1,3 @@
-Este é um projeto de Git criado na branch main
 Nome: Prycilla Valente
 Data: 28 de Julho de 2026.
 
